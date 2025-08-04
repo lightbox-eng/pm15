@@ -1,0 +1,16 @@
+#,Reference,Qty,Value,Footprint,DNP,Got
+1,"C1, C3, C4, C5, C6",5,100u,pm15:CP_Radial_D6.3mm_P2.50mm_Horizontal,,Y
+2,C2,1,1.5n,Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,Y
+3,D1,1,LED,LED_THT:LED_D3.0mm,,Y
+4,"D2, D3",2,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,,Y
+5,J1,1,USB_B_Micro,Connector_USB:USB_Micro-B_Molex-105017-0001,,Y
+6,J2,1,Conn_01x03,TerminalBlock:TerminalBlock_bornier-3_P5.08mm,,Y
+7,L1,1,2 x 100uH,pm15:SRF0703,,Y
+8,R1,1,1.8k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Y
+9,R2,1,0.22,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Y
+10,R3,1,180,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Y
+11,R4,1,2k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Y
+12,R5,1,27k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Y
+13,U1,1,MC34063AP,Package_DIP:DIP-8_W7.62mm,,Y
+14,U2,1,LM7815_TO220,Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown,,Y
+15,U3,1,LM7915_TO220,Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown,,Y
